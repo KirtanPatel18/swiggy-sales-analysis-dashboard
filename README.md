@@ -31,6 +31,7 @@ Sales by city
 Sales by restaurant
 Monthly trends
 Built an interactive dashboard using slicers and charts
+
 📈 Key Insights
 Identified top-performing cities based on order volume
 Found high-revenue restaurants
@@ -38,6 +39,7 @@ Observed sales trends over time
 Analyzed delivery performance patterns
 Also check Indian map sales
 Sates wise order and sales
+
 📷 Dashboard Preview
 ![Dashboard](dashboard/dashboard.png)
 
@@ -50,6 +52,7 @@ The dashboard provides a clear overview of sales performance and helps businesse
 Create Power BI dashboard
 Perform SQL-based analysis
 Add customer segmentation
+
 💡 Skills Demonstrated
 Data Cleaning
 Data Analysis
